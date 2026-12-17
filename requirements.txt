@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+requests
+langchain-core>=1.0
+langchain-text-splitters
+langchain-chroma
+langchain-google-genai>=4.2.4
+pypdf
+python-docx
+trafilatura
+flashrank
+python-dotenv
+# tests and evaluation
+reportlab
+deepeval
+google-genai
